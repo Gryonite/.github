@@ -26,7 +26,7 @@ This does not automatically mean the software is unsafe. Please make sure you're
 
 ### Gryonite Browser - Gryonites custom browser made to make you feel safe.
 
-### GryoniteMusicPlayer - Gryonites custom song player.
+### GryoniteMusicPlayer - Gryonites custom song player. (Being Remade)
 
 ### GryoCode - Gryonites coding language that is easy to use.
 
