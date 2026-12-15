@@ -32,14 +32,17 @@ This does not automatically mean the software is unsafe. Please make sure you're
 
 ### Gryonite - Our website.
 
-### yt-Gryo - Gryonties Video Downloader.
+### yt-Gryo - Gryonties Video Downloader. (Being Remade)
 
 
 
 
-# Gryonites Socials
+# The People Behind Gryonite
 
-![Gryonite Server](https://img.shields.io/badge/Discord_Server-blue?style=for-the-badge&logo=Discord&logoColor=white&color=blue&link=https%3A%2F%2Fdiscord.gg%2F2bYKaTn6q4)
+### Sploof - The Founder Of Gryonite.
 
+### SomethingPan - Co Founder Of Gryonite. Runs The Github Repositories And Its Website. Had The Idea To Form Gryonite.
+
+### ClorwiteClorox - The Logo Maker Of Gryonite.
 
 
