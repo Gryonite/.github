@@ -32,7 +32,6 @@ This does not automatically mean the software is unsafe. Please make sure you're
 
 ### Gryonite - Our website.
 
-### yt-Gryo - Gryonties Video Downloader. (Being Remade)
 
 
 
